@@ -50,11 +50,10 @@ Current disk capacity at 33%
 Encountered error with depreciated web-socket package dependency required by Cube
 No further development on the package since 2013.
 
-Switched to InfluxDB instead of MongoDB
+Switched to InfluxDB
 
 > wget https://s3.amazonaws.com/influxdb/influxdb-0.11.0-1.x86_64.rpm
 > sudo yum localinstall influxdb-0.11.0-1.x86_64.rpm
 
-
-
+Due to some further reading on the subject of real-time data analysis and based on what CERN's performance benchmarking recommends, I uninstalled InfluxDB then switched to elasticsearch for scalability
      
