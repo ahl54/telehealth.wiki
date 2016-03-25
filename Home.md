@@ -57,5 +57,8 @@ Switched to InfluxDB (momentarily!)
 
 Switched to elasticsearch
 
-Due to some further reading on the subject of real-time data analysis and based on what CERN's performance benchmarking recommends, I uninstalled InfluxDB then switched to elasticsearch for scalability
+Due to some further reading on the subject of real-time data analysis and based on what CERN's performance benchmarking recommends, I uninstalled InfluxDB then switched to elasticsearch for scalability.
+
+Current disk capacity at 36%
+
      
