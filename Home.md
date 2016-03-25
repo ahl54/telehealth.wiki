@@ -67,4 +67,5 @@ So we uninstall Java 1.7.0 and install Java 1.8.0 instead
 
      sudo yum remove java-1.7.0-openjdk
      sudo yum install java-1.8.0
-     
+    
+Installed Grafana for dashboard visualization for time series data and configured to use ElasticSearch as a its datasource
