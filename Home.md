@@ -61,4 +61,10 @@ Due to some further reading on the subject of real-time data analysis and based 
 
 Current disk capacity at 36%
 
+Elasticsearch also requires Java version 1.8.0 and the current Linux AMI has Java 1.7.0_72 by default.
+
+So we uninstall Java 1.7.0 and install Java 1.8.0 instead 
+
+     sudo yum remove java-1.7.0-openjdk
+     sudo yum install java-1.8.0
      
