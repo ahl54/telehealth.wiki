@@ -1,6 +1,6 @@
 # Welcome to the telehealth wiki!
 
-This is web application project built on Django, MongoDB, and Cube.js to continuously visualize real-time biomedical data from biosensors using Amazon cloud compute services.
+This is web application project built on Django, Grafana, and ElasticSearch to continuously visualize real-time biomedical data from biosensors in the web browser.
 
 Kernel information: t1.micro Amazon Linux AMI server
 
