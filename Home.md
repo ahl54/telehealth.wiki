@@ -55,5 +55,7 @@ Switched to InfluxDB
 > wget https://s3.amazonaws.com/influxdb/influxdb-0.11.0-1.x86_64.rpm
 > sudo yum localinstall influxdb-0.11.0-1.x86_64.rpm
 
+Switched to elasticsearch
+
 Due to some further reading on the subject of real-time data analysis and based on what CERN's performance benchmarking recommends, I uninstalled InfluxDB then switched to elasticsearch for scalability
      
