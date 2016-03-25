@@ -50,10 +50,10 @@ Current disk capacity at 33%
 Encountered error with depreciated web-socket package dependency required by Cube
 No further development on the package since 2013.
 
-Switched to InfluxDB
+Switched to InfluxDB (momentarily!)
 
-> wget https://s3.amazonaws.com/influxdb/influxdb-0.11.0-1.x86_64.rpm
-> sudo yum localinstall influxdb-0.11.0-1.x86_64.rpm
+<s> wget https://s3.amazonaws.com/influxdb/influxdb-0.11.0-1.x86_64.rpm </s>
+<s> sudo yum localinstall influxdb-0.11.0-1.x86_64.rpm </s>
 
 Switched to elasticsearch
 
