@@ -44,6 +44,10 @@ Solution to error discussed here
 
 Install successful!
 
+> [websocket v1.0.8] Native extension compilation successful!
+
+Current disk capacity at 33%
+
 
 
      
