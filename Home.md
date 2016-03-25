@@ -36,11 +36,11 @@ Error encountered development source for websocker-server down
 Solution to error discussed here
 
 > http://stackoverflow.com/questions/33687334/npm-install-cube-error-no-dist-in-websocket-server-package
-> cd node_modules/
-> git clone https://github.com/miksago/node-websocket-server
-> mv node-websocket-server websocket-server
-> cd ..
-> npm install cube
+* > cd node_modules/
+* > git clone https://github.com/miksago/node-websocket-server
+* > mv node-websocket-server websocket-server
+* > cd ..
+* > npm install cube
 
 Install successful!
 
