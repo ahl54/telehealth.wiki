@@ -2,6 +2,48 @@
 
 This is web application project built on Django, MongoDB, and Cube.js to continuously visualize real-time biomedical data from biosensors using Amazon cloud compute services.
 
+Kernel information: t1.micro Amazon Linux AMI server
+
+> https://aws.amazon.com/amazon-linux-ami/2015.09-release-notes/
+
 ## Development log March 25, 2016
-Installed MongoDB 3.2.4.1 on the remote server
- Current capacity of the database takes 28% of a t1.micro Amazon Linux AMI server
+
+Installed MongoDB 3.2.4.1
+
+> https://docs.mongodb.org/manual/tutorial/install-mongodb-on-red-hat/
+
+Current disk capacity at 28%
+
+Installed dependencies for Nodejs
+
+     sudo yum install openssl-devel
+
+Current disk capacity at 32%
+
+Installed Nodejs and NPM
+
+     sudo yum install nodejs npm --enablerepo=epel
+
+Current disk capacity at 33%
+
+Installed cube
+
+     sudo npm install cube
+
+Error encountered development source for websocker-server down
+> 397 error Error: No dist in websocket-server package
+
+Solution to error discussed here
+
+> http://stackoverflow.com/questions/33687334/npm-install-cube-error-no-dist-in-websocket-server-package
+> cd node_modules/
+> git clone https://github.com/miksago/node-websocket-server
+> mv node-websocket-server websocket-server
+> cd ..
+> npm install cube
+
+Install successful!
+
+
+
+     
